@@ -10,16 +10,14 @@ export function addItem(e) {
         title: formData.get('taskName'),
         desc: formData.get('taskDescription')
     } 
-
     if (!data.title || !data.desc) {
         return alert('Fill all fields')
     }
-        //відмалюуй дані на сторінці
-        renderTask(data);
-        //збережи дані в ЛС
-        storage.saveTask(data);
-        
-        e.currentTarget.reset();
+    //відмалюуй дані на сторінці
+    renderTask(data);
+    //збережи дані в ЛС
+    storage.saveTask(data);
+    e.currentTarget.reset();
 }
 
 

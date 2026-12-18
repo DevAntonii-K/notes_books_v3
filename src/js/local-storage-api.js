@@ -14,4 +14,11 @@ export function deleteTask(itemId) {
     const filteredTasks = tasks.filter(({ id }) => id !== itemId);
     localStorage.setItem('tasks', JSON.stringify(filteredTasks))
 }
-// lssssss
+
+export function saveTheme(theme) {
+    localStorage.setItem('theme', theme)
+}
+
+export function getTheme() {
+    return localStorage.getItem('theme')
+}

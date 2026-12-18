@@ -11,3 +11,8 @@ function createMarkup({title, desc, id}) {
 export function renderTask(data) {
     refs.list.insertAdjacentHTML('afterbegin', createMarkup(data))
 }
+
+export function renderList(arr) {
+    const sortedArray = arr.toSorted((a, b) => b.id - a.id);
+    refs.list.innerHTML = sortedArray.map((el) => createMarkup(el)).join('')
+}
