@@ -1,14 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="theme-dark" lang="en">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/notes_books_v3/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Notes books</title>
+    <script>
+      const theme = localStorage.getItem('theme');
+      if (theme === 'theme-light'){
+        document.documentElement.classList.toggle('theme-dark');
+        document.documentElement.classList.toggle('theme-light');
+      }
+    </script>
     <script type="module" crossorigin src="/notes_books_v3/index.js"></script>
-    <link rel="stylesheet" crossorigin href="/notes_books_v3/assets/index-CkhCT6Zn.css">
+    <link rel="stylesheet" crossorigin href="/notes_books_v3/assets/index-DHa5G4vv.css">
   </head>
-  <body class="theme-dark">
+  <body>
     <header class="header">
   <div class="container header-container">
     <svg
