@@ -14,3 +14,4 @@ export function deleteTask(itemId) {
     const filteredTasks = tasks.filter(({ id }) => id !== itemId);
     localStorage.setItem('tasks', JSON.stringify(filteredTasks))
 }
+// lssssss
