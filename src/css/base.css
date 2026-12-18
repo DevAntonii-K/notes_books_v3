@@ -53,32 +53,32 @@ body {
 }
 
 /* Основна світла тема */
-body.theme-light {
+html.theme-light body{
   background-color: #f0f0f0;
   color: #333;
 }
 
-body.theme-light .header {
+html.theme-light .header {
   background-image: linear-gradient(270deg, #ffcc00, #ff9900, #ff6600);
 }
 
-body.theme-light .task-list-item {
+html.theme-light .task-list-item {
   background-color: #fff8e1;
   color: #333;
   border: 1px solid #ffcc00;
 }
 
 /* Темна тема */
-body.theme-dark {
+html.theme-dark body{
   background-color: #1e1e1e;
   color: #ffffff;
 }
 
-body.theme-dark .header {
+html.theme-dark .header {
   background-image: linear-gradient(270deg, #222, #111, #000);
 }
 
-body.theme-dark .task-list-item {
+html.theme-dark .task-list-item {
   background-color: #333;
   color: #fff;
   border: 1px solid #ff6b0a;
@@ -98,12 +98,12 @@ body.theme-dark .task-list-item {
   transition: all 0.3s ease-in-out;
 }
 
-body.theme-dark .theme-toggle-button {
+html.theme-dark .theme-toggle-button {
   background: linear-gradient(45deg, #ff6b0a, #ff4500);
   color: white;
 }
 
-body.theme-light .theme-toggle-button {
+html.theme-light .theme-toggle-button {
   background: linear-gradient(45deg, #ffcc00, #ff9900);
   color: #333;
 }

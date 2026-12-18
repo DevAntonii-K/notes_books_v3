@@ -11,14 +11,14 @@ document.addEventListener('DOMContentLoaded', (e) => {
   if (tasks.length > 0) {
     renderList(tasks);
   }
-  if (getTheme() === 'theme-light') {
-    // if (!document.body.classList.contains(getTheme())) {
-    //   console.log(document.body.classList);
-    //   changeTheme();
+  // if (getTheme() === 'theme-light') {
+  //   // if (!document.body.classList.contains(getTheme())) {
+  //   //   console.log(document.body.classList);
+  //   //   changeTheme();
       
-    // }
-    changeTheme();
-  }
+  //   // }
+  //   changeTheme();
+  // }
 })
 refs.form.addEventListener('submit', tasks.addItem);
 refs.list.addEventListener('click', tasks.deleteItem)
